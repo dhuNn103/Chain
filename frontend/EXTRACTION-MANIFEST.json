@@ -1,0 +1,2316 @@
+{
+  "source": "frontend/runtime/legacy-runtime.js (migrated from the obsolete public bundle, which has been removed)",
+  "movedFunctions": [
+    {
+      "name": "fillLogin",
+      "g": "auth",
+      "start": 5480,
+      "end": 5619
+    },
+    {
+      "name": "loginView",
+      "g": "auth",
+      "start": 5620,
+      "end": 7466
+    },
+    {
+      "name": "login",
+      "g": "auth",
+      "start": 7467,
+      "end": 8102
+    },
+    {
+      "name": "logout",
+      "g": "auth",
+      "start": 8103,
+      "end": 8315
+    },
+    {
+      "name": "stats",
+      "g": "reports",
+      "start": 13715,
+      "end": 14342
+    },
+    {
+      "name": "addTable",
+      "g": "tables",
+      "start": 15482,
+      "end": 15662
+    },
+    {
+      "name": "confirmO",
+      "g": "pos",
+      "start": 17014,
+      "end": 17113
+    },
+    {
+      "name": "openT",
+      "g": "pos",
+      "start": 17114,
+      "end": 17156
+    },
+    {
+      "name": "drawT",
+      "g": "pos",
+      "start": 17157,
+      "end": 19016
+    },
+    {
+      "name": "addC",
+      "g": "pos",
+      "start": 19017,
+      "end": 19159
+    },
+    {
+      "name": "send",
+      "g": "pos",
+      "start": 19160,
+      "end": 19501
+    },
+    {
+      "name": "cancelI",
+      "g": "pos",
+      "start": 19502,
+      "end": 19903
+    },
+    {
+      "name": "serve",
+      "g": "pos",
+      "start": 19904,
+      "end": 20066
+    },
+    {
+      "name": "cleaned",
+      "g": "pos",
+      "start": 20067,
+      "end": 20149
+    },
+    {
+      "name": "moveT",
+      "g": "pos",
+      "start": 20150,
+      "end": 20369
+    },
+    {
+      "name": "mergeT",
+      "g": "pos",
+      "start": 20370,
+      "end": 20547
+    },
+    {
+      "name": "calc",
+      "g": "pos",
+      "start": 20587,
+      "end": 20807
+    },
+    {
+      "name": "hpApplyPosMemberDiscount",
+      "g": "homepage",
+      "start": 20809,
+      "end": 21646
+    },
+    {
+      "name": "payM",
+      "g": "pos",
+      "start": 21648,
+      "end": 23397
+    },
+    {
+      "name": "upd",
+      "g": "pos",
+      "start": 23398,
+      "end": 24190
+    },
+    {
+      "name": "pay",
+      "g": "pos",
+      "start": 24191,
+      "end": 25131
+    },
+    {
+      "name": "kds",
+      "g": "kds",
+      "start": 26198,
+      "end": 26362
+    },
+    {
+      "name": "addM",
+      "g": "menu",
+      "start": 27992,
+      "end": 28305
+    },
+    {
+      "name": "drawQR",
+      "g": "qr-management",
+      "start": 28751,
+      "end": 28886
+    },
+    {
+      "name": "qrView",
+      "g": "qr-order",
+      "start": 28887,
+      "end": 29867
+    },
+    {
+      "name": "qAdd",
+      "g": "qr-order",
+      "start": 29868,
+      "end": 30011
+    },
+    {
+      "name": "qSend",
+      "g": "qr-order",
+      "start": 30012,
+      "end": 30582
+    },
+    {
+      "name": "setU",
+      "g": "attendance",
+      "start": 34693,
+      "end": 34744
+    },
+    {
+      "name": "addM",
+      "g": "menu",
+      "start": 42104,
+      "end": 42438
+    },
+    {
+      "name": "editM",
+      "g": "menu",
+      "start": 42439,
+      "end": 43182
+    },
+    {
+      "name": "saveM",
+      "g": "menu",
+      "start": 43183,
+      "end": 43499
+    },
+    {
+      "name": "delM",
+      "g": "menu",
+      "start": 43500,
+      "end": 43868
+    },
+    {
+      "name": "tblM",
+      "g": "tables",
+      "start": 56564,
+      "end": 57269
+    },
+    {
+      "name": "addTable",
+      "g": "tables",
+      "start": 57270,
+      "end": 57648
+    },
+    {
+      "name": "togT",
+      "g": "tables",
+      "start": 57649,
+      "end": 57837
+    },
+    {
+      "name": "renT",
+      "g": "tables",
+      "start": 57838,
+      "end": 58130
+    },
+    {
+      "name": "delT",
+      "g": "tables",
+      "start": 58131,
+      "end": 58416
+    },
+    {
+      "name": "addM",
+      "g": "menu",
+      "start": 60857,
+      "end": 61125
+    },
+    {
+      "name": "editM",
+      "g": "menu",
+      "start": 61126,
+      "end": 61653
+    },
+    {
+      "name": "saveM",
+      "g": "menu",
+      "start": 61654,
+      "end": 61919
+    },
+    {
+      "name": "renT",
+      "g": "tables",
+      "start": 66022,
+      "end": 66281
+    },
+    {
+      "name": "delT",
+      "g": "tables",
+      "start": 66282,
+      "end": 66586
+    },
+    {
+      "name": "cancelI",
+      "g": "pos",
+      "start": 66587,
+      "end": 67082
+    },
+    {
+      "name": "pay",
+      "g": "pos",
+      "start": 67083,
+      "end": 67971
+    },
+    {
+      "name": "delM",
+      "g": "menu",
+      "start": 68505,
+      "end": 68901
+    },
+    {
+      "name": "menuHtml",
+      "g": "menu",
+      "start": 77671,
+      "end": 78728
+    },
+    {
+      "name": "cartRow",
+      "g": "menu",
+      "start": 78729,
+      "end": 79046
+    },
+    {
+      "name": "cq",
+      "g": "menu",
+      "start": 79047,
+      "end": 79151
+    },
+    {
+      "name": "hot",
+      "g": "menu",
+      "start": 81612,
+      "end": 81902
+    },
+    {
+      "name": "menuHtml",
+      "g": "menu",
+      "start": 81947,
+      "end": 83602
+    },
+    {
+      "name": "quick",
+      "g": "pos",
+      "start": 83626,
+      "end": 84130
+    },
+    {
+      "name": "outIng",
+      "g": "menu",
+      "start": 86011,
+      "end": 86507
+    },
+    {
+      "name": "oi",
+      "g": "menu",
+      "start": 86508,
+      "end": 86863
+    },
+    {
+      "name": "openNewCategoryModal",
+      "g": "menu",
+      "start": 101591,
+      "end": 105562
+    },
+    {
+      "name": "pickCategoryChip",
+      "g": "menu",
+      "start": 105564,
+      "end": 105812
+    },
+    {
+      "name": "closeNewCategoryModal",
+      "g": "menu",
+      "start": 105814,
+      "end": 106155
+    },
+    {
+      "name": "confirmNewCategory",
+      "g": "menu",
+      "start": 106157,
+      "end": 108160
+    },
+    {
+      "name": "mForm",
+      "g": "menu",
+      "start": 108737,
+      "end": 113150
+    },
+    {
+      "name": "editM",
+      "g": "menu",
+      "start": 113151,
+      "end": 113180
+    },
+    {
+      "name": "addM",
+      "g": "menu",
+      "start": 113181,
+      "end": 113512
+    },
+    {
+      "name": "saveM",
+      "g": "menu",
+      "start": 113513,
+      "end": 113823
+    },
+    {
+      "name": "qt",
+      "g": "menu",
+      "start": 120058,
+      "end": 120224
+    },
+    {
+      "name": "addM",
+      "g": "menu",
+      "start": 120225,
+      "end": 120540
+    },
+    {
+      "name": "saveM",
+      "g": "menu",
+      "start": 120541,
+      "end": 120835
+    },
+    {
+      "name": "dbS",
+      "g": "reports",
+      "start": 149493,
+      "end": 149529
+    },
+    {
+      "name": "dbFlt",
+      "g": "reports",
+      "start": 149530,
+      "end": 149690
+    },
+    {
+      "name": "dbRows",
+      "g": "reports",
+      "start": 149691,
+      "end": 150004
+    },
+    {
+      "name": "dbBarSVG",
+      "g": "reports",
+      "start": 150005,
+      "end": 151750
+    },
+    {
+      "name": "dbDonut",
+      "g": "reports",
+      "start": 151751,
+      "end": 153123
+    },
+    {
+      "name": "dbTop",
+      "g": "reports",
+      "start": 153124,
+      "end": 153741
+    },
+    {
+      "name": "dbStaff",
+      "g": "reports",
+      "start": 153742,
+      "end": 154234
+    },
+    {
+      "name": "dbFunnel",
+      "g": "reports",
+      "start": 154235,
+      "end": 155086
+    },
+    {
+      "name": "rfp",
+      "g": "reports",
+      "start": 159565,
+      "end": 159674
+    },
+    {
+      "name": "hdList",
+      "g": "reports",
+      "start": 160728,
+      "end": 160919
+    },
+    {
+      "name": "hdTable",
+      "g": "reports",
+      "start": 160920,
+      "end": 161529
+    },
+    {
+      "name": "hdFoot",
+      "g": "reports",
+      "start": 161530,
+      "end": 162127
+    },
+    {
+      "name": "pgFoot",
+      "g": "reports",
+      "start": 163319,
+      "end": 163899
+    },
+    {
+      "name": "rptPrintHtml",
+      "g": "reports",
+      "start": 163900,
+      "end": 165596
+    },
+    {
+      "name": "rptPrint",
+      "g": "reports",
+      "start": 165597,
+      "end": 165909
+    },
+    {
+      "name": "qrPageTables",
+      "g": "qr-management",
+      "start": 167531,
+      "end": 167683
+    },
+    {
+      "name": "qrPrint",
+      "g": "qr-management",
+      "start": 167684,
+      "end": 168264
+    },
+    {
+      "name": "qrPrintPage",
+      "g": "qr-management",
+      "start": 168265,
+      "end": 168336
+    },
+    {
+      "name": "qrFilteredTables",
+      "g": "qr-management",
+      "start": 179899,
+      "end": 180513
+    },
+    {
+      "name": "qrCopy",
+      "g": "qr-management",
+      "start": 180515,
+      "end": 180813
+    },
+    {
+      "name": "qrPrintOne",
+      "g": "qr-management",
+      "start": 180815,
+      "end": 180937
+    },
+    {
+      "name": "qrPrintAll",
+      "g": "qr-management",
+      "start": 180939,
+      "end": 181063
+    },
+    {
+      "name": "qrPrint",
+      "g": "qr-management",
+      "start": 181065,
+      "end": 182852
+    },
+    {
+      "name": "qrPreviewModal",
+      "g": "qr-management",
+      "start": 182854,
+      "end": 184964
+    },
+    {
+      "name": "qrDownloadPng",
+      "g": "qr-management",
+      "start": 184966,
+      "end": 187828
+    },
+    {
+      "name": "drawQR",
+      "g": "qr-management",
+      "start": 187830,
+      "end": 188207
+    },
+    {
+      "name": "v2OrderCard",
+      "g": "pos",
+      "start": 208960,
+      "end": 209764
+    },
+    {
+      "name": "v2Tile",
+      "g": "pos",
+      "start": 209765,
+      "end": 210211
+    },
+    {
+      "name": "tblM",
+      "g": "tables",
+      "start": 211552,
+      "end": 212858
+    },
+    {
+      "name": "v2KdsCard",
+      "g": "kds",
+      "start": 212859,
+      "end": 214129
+    },
+    {
+      "name": "quick",
+      "g": "pos",
+      "start": 215286,
+      "end": 215924
+    },
+    {
+      "name": "v2Pick",
+      "g": "pos",
+      "start": 215925,
+      "end": 215970
+    },
+    {
+      "name": "v2Mcard",
+      "g": "pos",
+      "start": 215971,
+      "end": 216322
+    },
+    {
+      "name": "v2Wt",
+      "g": "pos",
+      "start": 216323,
+      "end": 216580
+    },
+    {
+      "name": "v2Date",
+      "g": "pos",
+      "start": 218205,
+      "end": 218271
+    },
+    {
+      "name": "fdd",
+      "g": "pos",
+      "start": 218272,
+      "end": 218336
+    },
+    {
+      "name": "lgPreset",
+      "g": "pos",
+      "start": 218354,
+      "end": 218475
+    },
+    {
+      "name": "qHotList",
+      "g": "qr-order",
+      "start": 230210,
+      "end": 230374
+    },
+    {
+      "name": "qImg",
+      "g": "qr-order",
+      "start": 230375,
+      "end": 230488
+    },
+    {
+      "name": "qAddBtn",
+      "g": "qr-order",
+      "start": 230489,
+      "end": 230918
+    },
+    {
+      "name": "qHotCard",
+      "g": "qr-order",
+      "start": 230919,
+      "end": 231181
+    },
+    {
+      "name": "qItem",
+      "g": "qr-order",
+      "start": 231182,
+      "end": 231461
+    },
+    {
+      "name": "qGo",
+      "g": "qr-order",
+      "start": 231462,
+      "end": 231610
+    },
+    {
+      "name": "qSub",
+      "g": "qr-order",
+      "start": 231611,
+      "end": 231770
+    },
+    {
+      "name": "qSheet",
+      "g": "qr-order",
+      "start": 231771,
+      "end": 231812
+    },
+    {
+      "name": "qrView",
+      "g": "qr-order",
+      "start": 231813,
+      "end": 235144
+    },
+    {
+      "name": "v2oCats",
+      "g": "pos",
+      "start": 240322,
+      "end": 240407
+    },
+    {
+      "name": "v2oCat",
+      "g": "pos",
+      "start": 240408,
+      "end": 240480
+    },
+    {
+      "name": "v2oCard",
+      "g": "pos",
+      "start": 240481,
+      "end": 240912
+    },
+    {
+      "name": "v2oMenu",
+      "g": "pos",
+      "start": 240913,
+      "end": 241835
+    },
+    {
+      "name": "v2oCart",
+      "g": "pos",
+      "start": 241836,
+      "end": 242870
+    },
+    {
+      "name": "v2oOrders",
+      "g": "pos",
+      "start": 242871,
+      "end": 243871
+    },
+    {
+      "name": "v2oPick",
+      "g": "pos",
+      "start": 243872,
+      "end": 244861
+    },
+    {
+      "name": "v2oDo",
+      "g": "pos",
+      "start": 244862,
+      "end": 245328
+    },
+    {
+      "name": "drawT",
+      "g": "pos",
+      "start": 245329,
+      "end": 247408
+    },
+    {
+      "name": "v2oSetTab",
+      "g": "pos",
+      "start": 248579,
+      "end": 248638
+    },
+    {
+      "name": "drawT",
+      "g": "pos",
+      "start": 248639,
+      "end": 251315
+    },
+    {
+      "name": "pgBarF",
+      "g": "tables",
+      "start": 251839,
+      "end": 252426
+    },
+    {
+      "name": "tblRow",
+      "g": "tables",
+      "start": 252427,
+      "end": 253432
+    },
+    {
+      "name": "changeTableType",
+      "g": "tables",
+      "start": 253433,
+      "end": 254279
+    },
+    {
+      "name": "saveNewTableType",
+      "g": "tables",
+      "start": 254280,
+      "end": 254492
+    },
+    {
+      "name": "tblM",
+      "g": "tables",
+      "start": 254493,
+      "end": 256352
+    },
+    {
+      "name": "v2Mcard",
+      "g": "pos",
+      "start": 268934,
+      "end": 269405
+    },
+    {
+      "name": "v2ReadyCard",
+      "g": "kds",
+      "start": 273251,
+      "end": 274377
+    },
+    {
+      "name": "v2ServeTable",
+      "g": "kds",
+      "start": 274378,
+      "end": 274597
+    },
+    {
+      "name": "v2OrderCard",
+      "g": "pos",
+      "start": 279590,
+      "end": 280922
+    },
+    {
+      "name": "v2Tile",
+      "g": "pos",
+      "start": 287668,
+      "end": 288307
+    },
+    {
+      "name": "v2Tile",
+      "g": "pos",
+      "start": 290899,
+      "end": 291956
+    },
+    {
+      "name": "v2Wt",
+      "g": "pos",
+      "start": 292055,
+      "end": 292089
+    },
+    {
+      "name": "v2Panel",
+      "g": "pos",
+      "start": 292651,
+      "end": 292786
+    },
+    {
+      "name": "v2PickTile",
+      "g": "tables",
+      "start": 303056,
+      "end": 303598
+    },
+    {
+      "name": "quick",
+      "g": "pos",
+      "start": 303599,
+      "end": 304102
+    },
+    {
+      "name": "rpKi",
+      "g": "pos",
+      "start": 306448,
+      "end": 306650
+    },
+    {
+      "name": "lpwTog",
+      "g": "auth",
+      "start": 312480,
+      "end": 312752
+    },
+    {
+      "name": "setU",
+      "g": "attendance",
+      "start": 321458,
+      "end": 321774
+    },
+    {
+      "name": "editU",
+      "g": "attendance",
+      "start": 322360,
+      "end": 323407
+    },
+    {
+      "name": "saveU",
+      "g": "attendance",
+      "start": 323408,
+      "end": 324467
+    },
+    {
+      "name": "delU",
+      "g": "attendance",
+      "start": 324468,
+      "end": 325197
+    },
+    {
+      "name": "attList",
+      "g": "attendance",
+      "start": 328017,
+      "end": 328065
+    },
+    {
+      "name": "attCfg",
+      "g": "attendance",
+      "start": 328066,
+      "end": 328165
+    },
+    {
+      "name": "attAdmin",
+      "g": "attendance",
+      "start": 328166,
+      "end": 328216
+    },
+    {
+      "name": "attCanView",
+      "g": "attendance",
+      "start": 328217,
+      "end": 328291
+    },
+    {
+      "name": "ymd",
+      "g": "attendance",
+      "start": 328292,
+      "end": 328434
+    },
+    {
+      "name": "hmOf",
+      "g": "attendance",
+      "start": 328435,
+      "end": 328576
+    },
+    {
+      "name": "atOn",
+      "g": "attendance",
+      "start": 328577,
+      "end": 328721
+    },
+    {
+      "name": "dmy",
+      "g": "attendance",
+      "start": 328722,
+      "end": 329118
+    },
+    {
+      "name": "fmtH",
+      "g": "attendance",
+      "start": 329119,
+      "end": 329245
+    },
+    {
+      "name": "attCalc",
+      "g": "attendance",
+      "start": 329246,
+      "end": 329626
+    },
+    {
+      "name": "attOpenOf",
+      "g": "attendance",
+      "start": 329627,
+      "end": 329698
+    },
+    {
+      "name": "attWorkDays",
+      "g": "attendance",
+      "start": 329699,
+      "end": 329971
+    },
+    {
+      "name": "attAbsent",
+      "g": "attendance",
+      "start": 329972,
+      "end": 330269
+    },
+    {
+      "name": "attStats",
+      "g": "attendance",
+      "start": 330270,
+      "end": 330571
+    },
+    {
+      "name": "attStatus",
+      "g": "attendance",
+      "start": 330572,
+      "end": 330973
+    },
+    {
+      "name": "attEditInfo",
+      "g": "attendance",
+      "start": 330974,
+      "end": 331157
+    },
+    {
+      "name": "attStart",
+      "g": "attendance",
+      "start": 331158,
+      "end": 331609
+    },
+    {
+      "name": "attEnd",
+      "g": "attendance",
+      "start": 331610,
+      "end": 331793
+    },
+    {
+      "name": "attEditOpen",
+      "g": "attendance",
+      "start": 331794,
+      "end": 332535
+    },
+    {
+      "name": "attSaveEdit",
+      "g": "attendance",
+      "start": 332536,
+      "end": 333227
+    },
+    {
+      "name": "attManualOpen",
+      "g": "attendance",
+      "start": 333228,
+      "end": 333949
+    },
+    {
+      "name": "attSaveManual",
+      "g": "attendance",
+      "start": 333950,
+      "end": 334675
+    },
+    {
+      "name": "attSaveCfg",
+      "g": "attendance",
+      "start": 334676,
+      "end": 335045
+    },
+    {
+      "name": "attSet",
+      "g": "attendance",
+      "start": 335046,
+      "end": 335086
+    },
+    {
+      "name": "adminOthers",
+      "g": "attendance",
+      "start": 340479,
+      "end": 340578
+    },
+    {
+      "name": "isLastAdmin",
+      "g": "attendance",
+      "start": 340579,
+      "end": 340669
+    },
+    {
+      "name": "staffActions",
+      "g": "attendance",
+      "start": 340670,
+      "end": 341440
+    },
+    {
+      "name": "setU",
+      "g": "attendance",
+      "start": 341441,
+      "end": 341753
+    },
+    {
+      "name": "delU",
+      "g": "attendance",
+      "start": 341754,
+      "end": 342415
+    },
+    {
+      "name": "editU",
+      "g": "attendance",
+      "start": 342416,
+      "end": 344111
+    },
+    {
+      "name": "saveU",
+      "g": "attendance",
+      "start": 344112,
+      "end": 345459
+    },
+    {
+      "name": "staffActions",
+      "g": "attendance",
+      "start": 347351,
+      "end": 348393
+    },
+    {
+      "name": "qlTabs",
+      "g": "attendance",
+      "start": 350156,
+      "end": 350225
+    },
+    {
+      "name": "qlSetTab",
+      "g": "attendance",
+      "start": 350226,
+      "end": 350280
+    },
+    {
+      "name": "qlFilter",
+      "g": "attendance",
+      "start": 350281,
+      "end": 350322
+    },
+    {
+      "name": "qlKey",
+      "g": "attendance",
+      "start": 350323,
+      "end": 350408
+    },
+    {
+      "name": "qlLockBtn",
+      "g": "attendance",
+      "start": 350603,
+      "end": 351210
+    },
+    {
+      "name": "qlDelBtn",
+      "g": "attendance",
+      "start": 351211,
+      "end": 351516
+    },
+    {
+      "name": "qlViewOpen",
+      "g": "attendance",
+      "start": 351517,
+      "end": 352463
+    },
+    {
+      "name": "qlAddOpen",
+      "g": "attendance",
+      "start": 352464,
+      "end": 353208
+    },
+    {
+      "name": "qlAddSave",
+      "g": "attendance",
+      "start": 353209,
+      "end": 353731
+    },
+    {
+      "name": "qlStaffTab",
+      "g": "attendance",
+      "start": 353732,
+      "end": 357073
+    },
+    {
+      "name": "qlStatTab",
+      "g": "attendance",
+      "start": 357074,
+      "end": 358804
+    },
+    {
+      "name": "qlAttBody",
+      "g": "attendance",
+      "start": 358805,
+      "end": 358890
+    },
+    {
+      "name": "qlStaffTab",
+      "g": "attendance",
+      "start": 360293,
+      "end": 364173
+    },
+    {
+      "name": "qlFilter",
+      "g": "attendance",
+      "start": 364174,
+      "end": 364228
+    },
+    {
+      "name": "editU",
+      "g": "attendance",
+      "start": 367761,
+      "end": 370016
+    },
+    {
+      "name": "qlAddOpen",
+      "g": "attendance",
+      "start": 370113,
+      "end": 371704
+    },
+    {
+      "name": "qlAddSave",
+      "g": "attendance",
+      "start": 371705,
+      "end": 372501
+    },
+    {
+      "name": "qlViewOpen",
+      "g": "attendance",
+      "start": 373054,
+      "end": 375011
+    },
+    {
+      "name": "attWeekday",
+      "g": "attendance",
+      "start": 380845,
+      "end": 380950
+    },
+    {
+      "name": "xl2",
+      "g": "attendance",
+      "start": 380951,
+      "end": 381001
+    },
+    {
+      "name": "attEmpSheet",
+      "g": "attendance",
+      "start": 381002,
+      "end": 382617
+    },
+    {
+      "name": "attSummarySheet",
+      "g": "attendance",
+      "start": 382618,
+      "end": 383136
+    },
+    {
+      "name": "attDownload",
+      "g": "attendance",
+      "start": 383137,
+      "end": 383944
+    },
+    {
+      "name": "attExportUsers",
+      "g": "attendance",
+      "start": 383945,
+      "end": 384371
+    },
+    {
+      "name": "attExportOne",
+      "g": "attendance",
+      "start": 384372,
+      "end": 384449
+    },
+    {
+      "name": "attExportAll",
+      "g": "attendance",
+      "start": 384450,
+      "end": 384521
+    },
+    {
+      "name": "qlStaffTab",
+      "g": "attendance",
+      "start": 384522,
+      "end": 388443
+    },
+    {
+      "name": "qlClear",
+      "g": "attendance",
+      "start": 389666,
+      "end": 389738
+    },
+    {
+      "name": "attExportUsers",
+      "g": "attendance",
+      "start": 389739,
+      "end": 391233
+    },
+    {
+      "name": "attConfirmExport",
+      "g": "attendance",
+      "start": 391234,
+      "end": 391468
+    },
+    {
+      "name": "qlHasFilter",
+      "g": "attendance",
+      "start": 392426,
+      "end": 392497
+    },
+    {
+      "name": "v2oPick",
+      "g": "pos",
+      "start": 393409,
+      "end": 394747
+    },
+    {
+      "name": "login",
+      "g": "auth",
+      "start": 400258,
+      "end": 402143
+    },
+    {
+      "name": "qSend",
+      "g": "qr-order",
+      "start": 402637,
+      "end": 403263
+    },
+    {
+      "name": "boot",
+      "g": "entry",
+      "start": 403264,
+      "end": 404351
+    },
+    {
+      "name": "hpGetCatIcon",
+      "g": "homepage",
+      "start": 581965,
+      "end": 583020
+    },
+    {
+      "name": "hpGetCatOrderIndex",
+      "g": "homepage",
+      "start": 583155,
+      "end": 584341
+    },
+    {
+      "name": "hpSortCategories",
+      "g": "homepage",
+      "start": 584343,
+      "end": 584728
+    },
+    {
+      "name": "hpGetCategoryStats",
+      "g": "homepage",
+      "start": 584730,
+      "end": 586059
+    },
+    {
+      "name": "hpToggleMobileNav",
+      "g": "homepage",
+      "start": 586061,
+      "end": 586684
+    },
+    {
+      "name": "hpCloseAllDropdowns",
+      "g": "homepage",
+      "start": 586686,
+      "end": 587815
+    },
+    {
+      "name": "hpCloseOtherMenu",
+      "g": "homepage",
+      "start": 587817,
+      "end": 588392
+    },
+    {
+      "name": "hpCloseSubMenu",
+      "g": "homepage",
+      "start": 588394,
+      "end": 588984
+    },
+    {
+      "name": "hpToggleOtherMenu",
+      "g": "homepage",
+      "start": 588986,
+      "end": 590066
+    },
+    {
+      "name": "hpToggleSubMenu",
+      "g": "homepage",
+      "start": 590068,
+      "end": 591175
+    },
+    {
+      "name": "hpSyncHdrHeight",
+      "g": "homepage",
+      "start": 591177,
+      "end": 591713
+    },
+    {
+      "name": "hpCloseMobileNav",
+      "g": "homepage",
+      "start": 591961,
+      "end": 592363
+    },
+    {
+      "name": "removeVietnameseTones",
+      "g": "homepage",
+      "start": 608571,
+      "end": 608762
+    },
+    {
+      "name": "hpEnNoTone",
+      "g": "homepage",
+      "start": 608915,
+      "end": 609039
+    },
+    {
+      "name": "hpT",
+      "g": "homepage",
+      "start": 609073,
+      "end": 609247
+    },
+    {
+      "name": "hpTranslateCat",
+      "g": "homepage",
+      "start": 609249,
+      "end": 609835
+    },
+    {
+      "name": "hpTranslateDish",
+      "g": "homepage",
+      "start": 611716,
+      "end": 612097
+    },
+    {
+      "name": "hpToggleLang",
+      "g": "homepage",
+      "start": 612099,
+      "end": 612457
+    },
+    {
+      "name": "hpRenderLangBtn",
+      "g": "homepage",
+      "start": 612459,
+      "end": 612815
+    },
+    {
+      "name": "hpCheckHashRoute",
+      "g": "homepage",
+      "start": 612944,
+      "end": 613745
+    },
+    {
+      "name": "hpNavToFullMenu",
+      "g": "homepage",
+      "start": 614324,
+      "end": 615365
+    },
+    {
+      "name": "hpNavToMenuCat",
+      "g": "homepage",
+      "start": 615367,
+      "end": 615544
+    },
+    {
+      "name": "hpNavToAboutUs",
+      "g": "homepage",
+      "start": 615546,
+      "end": 616192
+    },
+    {
+      "name": "hpNavToMembership",
+      "g": "homepage",
+      "start": 616194,
+      "end": 616733
+    },
+    {
+      "name": "hpNavToPromotions",
+      "g": "homepage",
+      "start": 616735,
+      "end": 617274
+    },
+    {
+      "name": "hpNavToRecruitment",
+      "g": "homepage",
+      "start": 617276,
+      "end": 617820
+    },
+    {
+      "name": "hpNavTo",
+      "g": "homepage",
+      "start": 631130,
+      "end": 634320
+    },
+    {
+      "name": "hpInitScrollspy",
+      "g": "homepage",
+      "start": 636466,
+      "end": 637863
+    },
+    {
+      "name": "hpInitFullMenuScrollspy",
+      "g": "homepage",
+      "start": 637865,
+      "end": 639188
+    },
+    {
+      "name": "hpSyncCatDropdownActive",
+      "g": "homepage",
+      "start": 639190,
+      "end": 639456
+    },
+    {
+      "name": "getHpFeatures",
+      "g": "homepage",
+      "start": 640157,
+      "end": 641332
+    },
+    {
+      "name": "getHpServices",
+      "g": "homepage",
+      "start": 643526,
+      "end": 645060
+    },
+    {
+      "name": "getHpDishes",
+      "g": "homepage",
+      "start": 646822,
+      "end": 648122
+    },
+    {
+      "name": "getHpRecPerks",
+      "g": "homepage",
+      "start": 652922,
+      "end": 653624
+    },
+    {
+      "name": "getHpRecJobs",
+      "g": "homepage",
+      "start": 653626,
+      "end": 654006
+    },
+    {
+      "name": "getHpPromos",
+      "g": "homepage",
+      "start": 659153,
+      "end": 659523
+    },
+    {
+      "name": "getHpMemPerks",
+      "g": "homepage",
+      "start": 666552,
+      "end": 667254
+    },
+    {
+      "name": "getHpMemTiers",
+      "g": "homepage",
+      "start": 667256,
+      "end": 668382
+    },
+    {
+      "name": "getHpMemFaqs",
+      "g": "homepage",
+      "start": 668384,
+      "end": 668764
+    },
+    {
+      "name": "initHpEdTemp",
+      "g": "homepage",
+      "start": 668887,
+      "end": 669113
+    },
+    {
+      "name": "readCurrentPromosFromForm",
+      "g": "homepage",
+      "start": 669138,
+      "end": 670009
+    },
+    {
+      "name": "renderHpEdPromosList",
+      "g": "homepage",
+      "start": 670011,
+      "end": 672548
+    },
+    {
+      "name": "hpAddPromoItem",
+      "g": "homepage",
+      "start": 672550,
+      "end": 673090
+    },
+    {
+      "name": "hpRemovePromoItem",
+      "g": "homepage",
+      "start": 673092,
+      "end": 673431
+    },
+    {
+      "name": "readCurrentJobsFromForm",
+      "g": "homepage",
+      "start": 673454,
+      "end": 674207
+    },
+    {
+      "name": "renderHpEdJobsList",
+      "g": "homepage",
+      "start": 674209,
+      "end": 675891
+    },
+    {
+      "name": "hpAddJobItem",
+      "g": "homepage",
+      "start": 675893,
+      "end": 676315
+    },
+    {
+      "name": "hpRemoveJobItem",
+      "g": "homepage",
+      "start": 676317,
+      "end": 676649
+    },
+    {
+      "name": "readCurrentFaqsFromForm",
+      "g": "homepage",
+      "start": 676672,
+      "end": 677058
+    },
+    {
+      "name": "renderHpEdFaqsList",
+      "g": "homepage",
+      "start": 677060,
+      "end": 677884
+    },
+    {
+      "name": "hpAddFaqItem",
+      "g": "homepage",
+      "start": 677886,
+      "end": 678212
+    },
+    {
+      "name": "hpRemoveFaqItem",
+      "g": "homepage",
+      "start": 678214,
+      "end": 678542
+    },
+    {
+      "name": "getHpEditorModalHtml",
+      "g": "homepage",
+      "start": 678544,
+      "end": 682407
+    },
+    {
+      "name": "renderHpEditorTabPanes",
+      "g": "homepage",
+      "start": 682409,
+      "end": 682778
+    },
+    {
+      "name": "viewHomePage",
+      "g": "homepage",
+      "start": 684007,
+      "end": 684453
+    },
+    {
+      "name": "hpPickLocalImg",
+      "g": "homepage",
+      "start": 685940,
+      "end": 686362
+    },
+    {
+      "name": "hpPickMenuDish",
+      "g": "homepage",
+      "start": 686364,
+      "end": 686940
+    },
+    {
+      "name": "renderHpEditorTabContent",
+      "g": "homepage",
+      "start": 686942,
+      "end": 716095
+    },
+    {
+      "name": "isRestOpenNow",
+      "g": "homepage",
+      "start": 726216,
+      "end": 726637
+    },
+    {
+      "name": "hpOpenAdminLogin",
+      "g": "homepage",
+      "start": 727073,
+      "end": 728123
+    },
+    {
+      "name": "hpSetCat",
+      "g": "homepage",
+      "start": 728125,
+      "end": 728482
+    },
+    {
+      "name": "hpRenderDishes",
+      "g": "homepage",
+      "start": 728484,
+      "end": 730701
+    },
+    {
+      "name": "hpGetDepositPolicy",
+      "g": "homepage",
+      "start": 730761,
+      "end": 735519
+    },
+    {
+      "name": "hpUpdateDepositNotice",
+      "g": "homepage",
+      "start": 735521,
+      "end": 737064
+    },
+    {
+      "name": "hpBookTable",
+      "g": "homepage",
+      "start": 737066,
+      "end": 743005
+    },
+    {
+      "name": "hpSubscribe",
+      "g": "homepage",
+      "start": 743007,
+      "end": 744207
+    },
+    {
+      "name": "getDefaultBanners",
+      "g": "homepage",
+      "start": 744472,
+      "end": 745637
+    },
+    {
+      "name": "getHpBanners",
+      "g": "homepage",
+      "start": 745639,
+      "end": 745801
+    },
+    {
+      "name": "hpSlideItemHtml",
+      "g": "homepage",
+      "start": 746574,
+      "end": 748445
+    },
+    {
+      "name": "hpUpdateSliderUI",
+      "g": "homepage",
+      "start": 748447,
+      "end": 748969
+    },
+    {
+      "name": "hpResetTimer",
+      "g": "homepage",
+      "start": 748971,
+      "end": 749167
+    },
+    {
+      "name": "hpSliderGo",
+      "g": "homepage",
+      "start": 749169,
+      "end": 750233
+    },
+    {
+      "name": "hpSliderNext",
+      "g": "homepage",
+      "start": 750303,
+      "end": 751378
+    },
+    {
+      "name": "hpSliderPrev",
+      "g": "homepage",
+      "start": 751380,
+      "end": 752451
+    },
+    {
+      "name": "hpSliderPause",
+      "g": "homepage",
+      "start": 752453,
+      "end": 752593
+    },
+    {
+      "name": "hpSliderResume",
+      "g": "homepage",
+      "start": 752595,
+      "end": 752731
+    },
+    {
+      "name": "hpSlideClick",
+      "g": "homepage",
+      "start": 752733,
+      "end": 752879
+    },
+    {
+      "name": "hpSliderInit",
+      "g": "homepage",
+      "start": 752881,
+      "end": 754535
+    },
+    {
+      "name": "pickBannerImg",
+      "g": "homepage",
+      "start": 754537,
+      "end": 754812
+    },
+    {
+      "name": "toggleBannerAdminCollapse",
+      "g": "homepage",
+      "start": 754922,
+      "end": 755478
+    },
+    {
+      "name": "renderBannerAdminList",
+      "g": "homepage",
+      "start": 755480,
+      "end": 758819
+    },
+    {
+      "name": "openBannerModal",
+      "g": "homepage",
+      "start": 758821,
+      "end": 764110
+    },
+    {
+      "name": "saveBannerSlide",
+      "g": "homepage",
+      "start": 764112,
+      "end": 765173
+    },
+    {
+      "name": "delBanner",
+      "g": "homepage",
+      "start": 765175,
+      "end": 765464
+    },
+    {
+      "name": "moveBanner",
+      "g": "homepage",
+      "start": 765466,
+      "end": 765859
+    },
+    {
+      "name": "resetDefaultBanners",
+      "g": "homepage",
+      "start": 765861,
+      "end": 766140
+    },
+    {
+      "name": "openSubscribersModal",
+      "g": "homepage",
+      "start": 766322,
+      "end": 767995
+    },
+    {
+      "name": "renderSubscribersTableHtml",
+      "g": "homepage",
+      "start": 767997,
+      "end": 771772
+    },
+    {
+      "name": "renderSubTable",
+      "g": "homepage",
+      "start": 771774,
+      "end": 772093
+    },
+    {
+      "name": "delSubscriber",
+      "g": "homepage",
+      "start": 772095,
+      "end": 772746
+    },
+    {
+      "name": "copyAllSubEmails",
+      "g": "homepage",
+      "start": 772748,
+      "end": 773341
+    },
+    {
+      "name": "exportSubCsv",
+      "g": "homepage",
+      "start": 773343,
+      "end": 774002
+    },
+    {
+      "name": "applySmtpPreset",
+      "g": "homepage",
+      "start": 774004,
+      "end": 774467
+    },
+    {
+      "name": "toggleSmtpGuide",
+      "g": "homepage",
+      "start": 774469,
+      "end": 774626
+    },
+    {
+      "name": "testSmtp",
+      "g": "homepage",
+      "start": 774628,
+      "end": 776559
+    },
+    {
+      "name": "hpOpenSearchModal",
+      "g": "homepage",
+      "start": 779719,
+      "end": 780959
+    },
+    {
+      "name": "hpCloseSearchModal",
+      "g": "homepage",
+      "start": 780961,
+      "end": 781146
+    },
+    {
+      "name": "hpOnSearchInput",
+      "g": "homepage",
+      "start": 781148,
+      "end": 781235
+    },
+    {
+      "name": "hpClearSearchInput",
+      "g": "homepage",
+      "start": 781237,
+      "end": 781565
+    },
+    {
+      "name": "hpOnSearchKeyDown",
+      "g": "homepage",
+      "start": 781567,
+      "end": 782276
+    },
+    {
+      "name": "hpUpdateSpotlightHighlight",
+      "g": "homepage",
+      "start": 782278,
+      "end": 782696
+    },
+    {
+      "name": "hpActivateSpotlightItem",
+      "g": "homepage",
+      "start": 782698,
+      "end": 782892
+    },
+    {
+      "name": "hpRenderSearchResults",
+      "g": "homepage",
+      "start": 782894,
+      "end": 803195
+    },
+    {
+      "name": "hpOnSelectSearchDish",
+      "g": "homepage",
+      "start": 803197,
+      "end": 803340
+    },
+    {
+      "name": "hpShowAllMenuModal",
+      "g": "homepage",
+      "start": 803371,
+      "end": 803462
+    },
+    {
+      "name": "hpGetDishImg",
+      "g": "homepage",
+      "start": 803464,
+      "end": 805526
+    },
+    {
+      "name": "hpGetDishDesc",
+      "g": "homepage",
+      "start": 805528,
+      "end": 807518
+    },
+    {
+      "name": "hpGetDishRating",
+      "g": "homepage",
+      "start": 807520,
+      "end": 808707
+    },
+    {
+      "name": "hpChangeFullMenuCatPage",
+      "g": "homepage",
+      "start": 808770,
+      "end": 809168
+    },
+    {
+      "name": "hpRenderFullMenuPaginationButtons",
+      "g": "homepage",
+      "start": 809170,
+      "end": 810259
+    },
+    {
+      "name": "hpRenderFullMenuDishesHtml",
+      "g": "homepage",
+      "start": 810261,
+      "end": 816327
+    },
+    {
+      "name": "hpFilterFullMenuCat",
+      "g": "homepage",
+      "start": 816329,
+      "end": 816398
+    },
+    {
+      "name": "hpOnFullMenuSearch",
+      "g": "homepage",
+      "start": 816400,
+      "end": 816525
+    },
+    {
+      "name": "hpClearFullMenuSearch",
+      "g": "homepage",
+      "start": 816527,
+      "end": 816774
+    },
+    {
+      "name": "hpResetFullMenuFilter",
+      "g": "homepage",
+      "start": 816776,
+      "end": 817320
+    },
+    {
+      "name": "hpUpdateFullMenuDishesDom",
+      "g": "homepage",
+      "start": 817322,
+      "end": 817518
+    },
+    {
+      "name": "hpScrollToCategory",
+      "g": "homepage",
+      "start": 817745,
+      "end": 819820
+    },
+    {
+      "name": "hpOnCategoryClick",
+      "g": "homepage",
+      "start": 819822,
+      "end": 821255
+    },
+    {
+      "name": "hpRenderSharedHeader",
+      "g": "homepage",
+      "start": 821257,
+      "end": 831362
+    },
+    {
+      "name": "hpRenderSharedFooter",
+      "g": "homepage",
+      "start": 831364,
+      "end": 839002
+    },
+    {
+      "name": "hpRenderLoginModal",
+      "g": "homepage",
+      "start": 839004,
+      "end": 839515
+    },
+    {
+      "name": "hpFullMenuView",
+      "g": "homepage",
+      "start": 839517,
+      "end": 858092
+    },
+    {
+      "name": "hpAboutUsView",
+      "g": "homepage",
+      "start": 858094,
+      "end": 885643
+    },
+    {
+      "name": "hpInitQuoteTypewriter",
+      "g": "homepage",
+      "start": 885645,
+      "end": 889887
+    },
+    {
+      "name": "hpInitStatsCounters",
+      "g": "homepage",
+      "start": 889889,
+      "end": 893489
+    },
+    {
+      "name": "hpInitAboutUsStoryAnimation",
+      "g": "homepage",
+      "start": 893491,
+      "end": 894700
+    },
+    {
+      "name": "hpInitAboutUsPillarsAnimation",
+      "g": "homepage",
+      "start": 894702,
+      "end": 895826
+    },
+    {
+      "name": "hpInitAboutAnimation",
+      "g": "homepage",
+      "start": 895828,
+      "end": 896985
+    },
+    {
+      "name": "hpInitServicesAnimation",
+      "g": "homepage",
+      "start": 896987,
+      "end": 898195
+    },
+    {
+      "name": "hpInitFeaturedAnimation",
+      "g": "homepage",
+      "start": 898197,
+      "end": 899404
+    },
+    {
+      "name": "hpInitFooterSocialAnimation",
+      "g": "homepage",
+      "start": 899406,
+      "end": 900801
+    },
+    {
+      "name": "hpGetMemberProfileByPhone",
+      "g": "homepage",
+      "start": 901033,
+      "end": 903394
+    },
+    {
+      "name": "hpLookupMembership",
+      "g": "homepage",
+      "start": 903396,
+      "end": 907702
+    },
+    {
+      "name": "hpToggleFaq",
+      "g": "homepage",
+      "start": 907704,
+      "end": 908069
+    },
+    {
+      "name": "hpMembershipView",
+      "g": "homepage",
+      "start": 908071,
+      "end": 915881
+    },
+    {
+      "name": "hpPromotionsView",
+      "g": "homepage",
+      "start": 915883,
+      "end": 920508
+    },
+    {
+      "name": "hpFilterPromos",
+      "g": "homepage",
+      "start": 920754,
+      "end": 922686
+    },
+    {
+      "name": "hpCopyPromoCode",
+      "g": "homepage",
+      "start": 922688,
+      "end": 923140
+    },
+    {
+      "name": "hpFallbackCopyCode",
+      "g": "homepage",
+      "start": 923142,
+      "end": 923676
+    },
+    {
+      "name": "hpOpenApplyJobModal",
+      "g": "homepage",
+      "start": 923678,
+      "end": 930719
+    },
+    {
+      "name": "hpApplyJobPosition",
+      "g": "homepage",
+      "start": 930721,
+      "end": 931046
+    },
+    {
+      "name": "hpSubmitJobApplication",
+      "g": "homepage",
+      "start": 931048,
+      "end": 933442
+    },
+    {
+      "name": "hpRecruitmentView",
+      "g": "homepage",
+      "start": 933444,
+      "end": 943122
+    },
+    {
+      "name": "homeView",
+      "g": "homepage",
+      "start": 943125,
+      "end": 975366
+    },
+    {
+      "name": "refreshBookings",
+      "g": "reservations",
+      "start": 975648,
+      "end": 976948
+    },
+    {
+      "name": "confirmReservation",
+      "g": "reservations",
+      "start": 992640,
+      "end": 993060
+    },
+    {
+      "name": "seatReservation",
+      "g": "reservations",
+      "start": 993062,
+      "end": 993754
+    },
+    {
+      "name": "completeReservation",
+      "g": "reservations",
+      "start": 993756,
+      "end": 994189
+    },
+    {
+      "name": "cancelReservation",
+      "g": "reservations",
+      "start": 994191,
+      "end": 994743
+    },
+    {
+      "name": "deleteReservationAdmin",
+      "g": "reservations",
+      "start": 994745,
+      "end": 995210
+    },
+    {
+      "name": "updateAdbDepositHint",
+      "g": "reservations",
+      "start": 995265,
+      "end": 996016
+    },
+    {
+      "name": "openAddReservationModal",
+      "g": "reservations",
+      "start": 996018,
+      "end": 1002463
+    },
+    {
+      "name": "submitAddReservation",
+      "g": "reservations",
+      "start": 1002465,
+      "end": 1003592
+    },
+    {
+      "name": "updateEdbDepositHint",
+      "g": "reservations",
+      "start": 1003594,
+      "end": 1004262
+    },
+    {
+      "name": "openEditReservationModal",
+      "g": "reservations",
+      "start": 1004306,
+      "end": 1011309
+    },
+    {
+      "name": "submitEditReservation",
+      "g": "reservations",
+      "start": 1011311,
+      "end": 1012410
+    },
+    {
+      "name": "exportReservationsCsv",
+      "g": "reservations",
+      "start": 1012412,
+      "end": 1013105
+    },
+    {
+      "name": "setAssignModalTab",
+      "g": "reservations",
+      "start": 1013160,
+      "end": 1013258
+    },
+    {
+      "name": "assignTableModal",
+      "g": "reservations",
+      "start": 1013260,
+      "end": 1020865
+    },
+    {
+      "name": "assignTableToRes",
+      "g": "reservations",
+      "start": 1020867,
+      "end": 1021338
+    },
+    {
+      "name": "openForgotPasswordModal",
+      "g": "auth",
+      "start": 1022956,
+      "end": 1023402
+    },
+    {
+      "name": "closeForgotPasswordModal",
+      "g": "auth",
+      "start": 1023404,
+      "end": 1023511
+    },
+    {
+      "name": "fillFpIdentifier",
+      "g": "auth",
+      "start": 1023513,
+      "end": 1023702
+    },
+    {
+      "name": "fillFpOtp",
+      "g": "auth",
+      "start": 1023704,
+      "end": 1023920
+    },
+    {
+      "name": "toggleFpPwd",
+      "g": "auth",
+      "start": 1023922,
+      "end": 1024256
+    },
+    {
+      "name": "renderFpModal",
+      "g": "auth",
+      "start": 1024258,
+      "end": 1029485
+    },
+    {
+      "name": "submitFpStep1",
+      "g": "auth",
+      "start": 1029487,
+      "end": 1031186
+    },
+    {
+      "name": "resendFpOtp",
+      "g": "auth",
+      "start": 1031188,
+      "end": 1031908
+    },
+    {
+      "name": "submitFpStep2",
+      "g": "auth",
+      "start": 1031910,
+      "end": 1033916
+    },
+    {
+      "name": "backToApp",
+      "g": "auth",
+      "start": 1035740,
+      "end": 1036690
+    }
+  ],
+  "scriptOrder": [
+    "registry.js",
+    "pages/pos/index.js",
+    "pages/auth/index.js",
+    "pages/kds/index.js",
+    "pages/waiter/index.js",
+    "pages/menu/index.js",
+    "pages/tables/index.js",
+    "pages/qr-order/index.js",
+    "pages/qr-management/index.js",
+    "pages/reservations/index.js",
+    "pages/attendance/index.js",
+    "pages/settings/index.js",
+    "pages/reports/index.js",
+    "pages/dashboard/index.js",
+    "pages/homepage/index.js",
+    "runtime/legacy-runtime.js",
+    "entry.js"
+  ],
+  "remainingStatements": 470,
+  "servedFrom": "frontend/ (served at /frontend/* by src/middleware/staticServer.js)",
+  "movedPageTemplates": [
+    "pos",
+    "kds",
+    "waiter",
+    "menu",
+    "qr",
+    "report",
+    "staff",
+    "set",
+    "shift",
+    "log",
+    "attendance",
+    "home",
+    "book",
+    "overview"
+  ]
+}

@@ -1,0 +1,23 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+src/.sessions.json
+
+# Runtime customer data and backups (never commit production records)
+data.json
+data.json.*
+backups/
+data/backups/
+*.sqlite
+*.db
+
+# Logs and system
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+# Keep Font Awesome webfonts in source releases; all.min.css depends on these runtime files.
+# Test runtime data (may remain after interrupted test runs)
+test_data.json*
+test_sessions.json*
